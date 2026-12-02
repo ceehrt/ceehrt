@@ -9,7 +9,7 @@
 - 🌱 I'm currently exploring **LLMs, transformer models, and agentic AI workflows**.
 - 🤝 I'm open to collaborating on **AI, NLP, machine learning, and open-data research projects**.
 
-## 🔬 My Research
+### 🔬 My Research
 
 **Enhanced Ticket Classification Using NLP and Deep Learning for IT Helpdesk Support Systems**
 
@@ -22,7 +22,7 @@
 
 🔗 **DOI:** https://doi.org/10.1007/978-3-032-13806-4_14
 
-## 🛠️ Technical Skills
+### 🛠️ Technical Skills
 
 - **Programming:** Python, C#, SQL, VBA
 - **AI & Machine Learning:** TensorFlow, Keras, PyTorch, scikit-learn, NLP, LSTM, GRU, BERT, RoBERTa, DeBERTa
@@ -31,7 +31,7 @@
 - **Cloud & Development:** Azure, AWS, ASP.NET Core MVC, Git, GitHub
 - **Automation:** Excel VBA, workflow automation, business process improvement
 
-## 💼 Professional Experience
+### 💼 Professional Experience
 
 ### Programmer Intern | Brunton Ltd., Auckland
 *August 2024 – December 2024*
@@ -52,12 +52,12 @@
 - Collaborated with business users and vendors to improve enterprise systems.
 - Supported system testing, troubleshooting, and user acceptance testing.
 
-## 🎓 Academic Background
+### 🎓 Academic Background
 
 - **Master of Information Technology (Software Development)** — Auckland Institute of Studies, New Zealand (2025)
 - **Bachelor of Computer Engineering** — Suranaree University of Technology, Thailand (2002)
 
-## 🤝 Let's Connect
+### 🤝 Let's Connect
 
 I'm interested in collaborating on AI, NLP, data analytics, healthcare AI, and open-source research projects.
 

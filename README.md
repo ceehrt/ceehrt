@@ -13,7 +13,7 @@
 
 **Enhanced Ticket Classification Using NLP and Deep Learning for IT Helpdesk Support Systems**
 
-- Developed and evaluated NLP and deep learning models using Python, LSTM, GRU, with Tune and untune hyperparameters.
+- Developed and evaluated NLP and deep learning models using Python, LSTM, GRU, with tuned and untuned hyperparameters.
 - Achieved approximately **93% classification accuracy** in my published research.
 - Extended my experiments to transformer models, including BERT, RoBERTa, and DeBERTa.
 - Evaluated models using accuracy, precision, recall, F1-score, and confusion matrices.

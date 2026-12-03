@@ -1,6 +1,6 @@
 ### 👋 Hi, I'm Orapin!
 
-💻 **Software Developer | AI Researcher **
+💻 **Software Developer | AI Researcher | Data Analyst**
 
 - 🎓 I recently completed my **Master of Information Technology (Software Development)** at Auckland Institute of Studies, New Zealand.
 - 🔬 My research focuses on **Natural Language Processing (NLP), machine learning, deep learning, and automated text classification**.
@@ -13,7 +13,7 @@
 
 **Enhanced Ticket Classification Using NLP and Deep Learning for IT Helpdesk Support Systems**
 
-- Developed and evaluated NLP and deep learning models using Python, LSTM, GRU, and other neural network architectures.
+- Developed and evaluated NLP and deep learning models using Python, LSTM, GRU, with Tune and untune hyperparameters.
 - Achieved approximately **93% classification accuracy** in my published research.
 - Extended my experiments to transformer models, including BERT, RoBERTa, and DeBERTa.
 - Evaluated models using accuracy, precision, recall, F1-score, and confusion matrices.

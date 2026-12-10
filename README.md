@@ -57,7 +57,7 @@
 - **Master of Information Technology (Software Development)** — Auckland Institute of Studies, New Zealand (2025)
 - **Bachelor of Computer Engineering** — Suranaree University of Technology, Thailand (2002)
 
-### 🤝 Let's Connect
+###  Let's Connect 👋
 
 I'm interested in collaborating on AI, NLP, data analytics, healthcare AI, and open-source research projects.
 

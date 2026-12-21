@@ -1,4 +1,4 @@
-### 👋 Hi, I'm Orapin Pakkarapanit !
+### 👋 Hi, I'm Orapin !
 
 💻 **Software Developer | AI Researcher | Data Analyst**
 
